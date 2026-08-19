@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bits & Bytes</title>
+  <style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Courier New', Courier, monospace;
+  margin: 0;
+  background-color: #f4f0fb;
+  color: #2D1B4E;
+  line-height: 1.6;
+}
+
+header {
+  background-color: #2D1B4E;
+  color: #FFFFFF;
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 0 16px 0;
+  overflow: hidden;
+}
+
+header .capa {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  display: block;
+}
+
+header h1 {
+  margin: 16px 0 4px 0;
+  font-size: 2rem;
+  letter-spacing: 1px;
+}
+
+header p {
+  margin: 0;
+  padding: 0 16px;
+  opacity: 0.9;
+  font-size: 0.95rem;
+}
+
+main {
+  max-width: 800px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+.post {
+  background-color: #ffffff;
+  border: 3px solid #2D1B4E;
+  border-radius: 4px;
+  padding: 24px;
+}
+
+.post-icone {
+  width: 80px;
+  height: 80px;
+  display: block;
+  margin-bottom: 16px;
+  image-rendering: pixelated;
+}
+
+h2 {
+  margin-top: 0;
+  color: #EE6C4D;
+}
+
+.autor {
+  font-style: italic;
+  color: #666;
+  margin-top: -8px;
+}
+
+footer {
+  text-align: center;
+  padding: 16px;
+  color: #2D1B4E;
+  font-size: 0.85rem;
+}
+
+</style>
+</head>
+<body>
+  <header>
+    <img src="data:image/png;base64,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" alt="Capa em tons de roxo e laranja com barras coloridas em estilo retro" class="capa">
+    <h1>Bits &amp; Bytes</h1>
+    <p>Um blog retrô sobre tecnologia, códigos e curiosidades da computação</p>
+  </header>
+
+  <main>
+    <article class="post">
+      <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAABQCAIAAAABc2X6AAAA8ElEQVR4nO3csQ3CMBBA0QTRMwAzwArUNKzLHtmECaCgdqSLzpj8+6/H5CuRjpjAfDk/pp6W5yv6kuv91ONIvg79lv5PBtMZTGcw3TFroQ3zNrpUynwud4YNpjOYzmC68BxOnLdZbx2az+XOsMF0BtMZTNecwwPnbVRoPpc7wwbTGUxnMN38Xm6jj+Gn0jbiV4Ru0Ht/4Cl3SRtMZzCdwXQG0xlMZzBdueB698Otm9UdbcS3uBE/TQbzGUxnMF1zX3pH89kH09YYTGcwncF04e+HB85nf6i1hcF0BtMZTJf2nFbifPaPSzIZTGcwXbngD5OFKepgEjOhAAAAAElFTkSuQmCC" alt="Ícone em pixel art amarelo representando um coração digital" class="post-icone">
+
+      <h2>Bem-vindo ao Bits &amp; Bytes</h2>
+      <p class="autor">Por: Estudante Alura</p>
+      <p>Esse espaço nasceu para juntar duas paixões: tecnologia e nostalgia dos jogos antigos. Aqui você vai encontrar posts sobre programação com um toque retrô.</p>
+    </article>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Bits &amp; Bytes</p>
+  </footer>
+</body>
+</html>
